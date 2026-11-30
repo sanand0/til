@@ -2,6 +2,14 @@
 
 ## Nov 2026
 
+- 26 Nov 2026. Astra made a discovery in _history_, of all subjects. [It found who authored a sketchbook from 1808](https://x.com/HistoryGPT/status/2125213218045858149).
+- 26 Nov 2026. [S2Vec is a geospatial embedding model from Google](https://research.google/blog/mapping-the-modern-world-how-s2vec-learns-the-language-of-our-cities/). It's not yet publicly available, so I'm not sure how good it is, but it might be an alternative to [OlmoEarth](https://allenai.org/olmoearth) for certain tasks. <!-- https://chatgpt.com/c/6b079a94-9c0c-83ec-9ed8-19a21c9d7782 -->
+- 25 Nov 2026. Google continues to roll out its AI capabilities poorly in some areas. On my work Google Workspace account, I exhausted my weekly quote within 5 minutes of asking Gemini 4 Hydrogen on [Antigravity](https://antigravity.google/) to review a single project. It started 5 sub-agents, ... and just died.
+- 24 Nov 2026. [Hex](https://github.com/anomalyco/hex) is the dication software I'm trying out now. It feels more responsive than the Visual Studio Code dictation engine, and also lets me insert anywhere. (But I think the main problem is that I need to get used to dictation - and it feels like Hex might help.)
+- 24 Nov 2026. [Nobody Knows Anything](https://burcs.dev/notes/nobody-knows-anything/), paraphrased: "Someone'll automate what you're doing, better. Don't bother. Just build what you need or enjoy, and don't worry."
+- 23 Nov 2026. [Code Mode in Claude](https://code.claude.com/docs/en/code-mode) is a promising experimental feature. Claude writes JS code that can call tools - which means bulk / parallel tool calls (e.g. web searches) become possible - even conditional flows. Unfortunately, you can't use it along with computer use #ForNow so I'll wait for Anthropic to sort this out.
+- 23 Nov 2026. [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) converts coding agent subscriptions into API access #ForNow. Since coding agent usage is discounted, this is an interesting way to reduce token costs, and seems to be leveraged by a lot of applications. It even supports creating a cluster! This isn't a full API, e.g. audio transcription doesn't work #ForNow. But clearly, the infrastructure for token re-distribution is getting stronger #ForNow, and truly feels like commoditization.
+- 23 Nov 2026. I usually use my [Visualizing LLM Hallucinations](https://sanand0.github.io/llmviz/) demo to show how LLMs work. But this is old. [Gemma.ai's How LLMs Work](https://gemma.ai/learn/how-llms-work/) is a more modern walk-through of how LLMs work. It's more complex than I'd like, but [tokenization](https://gemma.ai/learn/how-llms-work/#tokenization), part of [embeddings](https://gemma.ai/learn/how-llms-work/#embeddings), and [sampling](https://gemma.ai/learn/how-llms-work/#sampling) seem explainable to a lay audience.
 - 19 Nov 2026. Interesting thoughts from Sidu's [After AI, There Is No Average](https://sidu.in/essays/after-ai-there-is-no-average.html)
   - "... because if you and your agent do a month’s worth of work in a day, you now have to make a month’s worth of decisions in a day."
 - 19 Nov 2026. GPT 6.2 Astra seems to have enough spatial ability to figure out player positions from videos. [X](https://x.com/skalskip92/status/2122783085531979799)
@@ -610,7 +618,7 @@
   - **Sceptical verification** is the strongest thread.
 - 26 Jan 2026. Mintlify is [proposing `.well-known/skills/`](https://www.mintlify.com/blog/skill-md) as the directory to store LLM skills sites want to publish. This could be an extension of the `llms.txt` mechanism.
 - 26 Jan 2026. [Open Responses](https://www.openresponses.org/) is the open version of OpenAI's Responses API. [OpenRouter](https://openrouter.ai/docs/api/reference/responses/overview) and [HuggingFace](https://huggingface.co/blog/open-responses) support is a big deal, and though Google, Anthropic, Meta etc. don't yet support it, they might.
-- 26 Jan 2025. When using AI coding agents, CLI beats APIs. Simpler models are able to use the CLI more reliably than APIs. [Simon Willison](https://simonwillison.net/2026/Jan/17/jeremy-daer/)
+- 26 Jan 2026. When using AI coding agents, CLI beats APIs. Simpler models are able to use the CLI more reliably than APIs. [Simon Willison](https://simonwillison.net/2026/Jan/17/jeremy-daer/)
 - 26 Jan 2026. [Restish](https://rest.sh/) converts OpenAPI specs into CLI tools - with shell completion. Combined with an OAuth CLI like [oauth2c](https://github.com/SecureAuthCorp/oauth2c) this is a great way to conert APIs to CLI commands. [Via](https://walters.app/blog/composing-apis-clis)
 - 26 Jan 2026. Vercel's [agent-browser](https://github.com/vercel-labs/agent-browser) seems a good CLI choice for browser automation, alongside [playwright-cli](https://github.com/microsoft/playwrite-cli). It may be work switching from direct Playwright coding (on CDP). [ChatGPT](https://chatgpt.com/share/69770999-5d50-8003-8795-d297a1bb0c09)
 - 26 Jan 2026. Capturing actions using HAR and passing it to LLMs seems like another clever way of using AI coding agents for browser automation. [Via](https://walters.app/blog/composing-apis-clis)
@@ -629,7 +637,7 @@
 - 25 Jan 2026. DeepSeek created an external memory system for LLMs that lets them look up (instead of computing to remember) knowledge. That means CPU RAM can be used instead of GPU, models can become smaller, and training can become faster. This looks like an example of how algorithms/ideas can continue the scaling laws. [Gemini](https://gemini.google.com/share/a94760cc5e2e) via [Jeremy Howard](https://bsky.app/profile/eugenevinitsky.bsky.social/post/3mcap4nt5ms2g)
 - 24 Jan 2026. We are starting to talk like LLMs. [Empirical evidence of Large Language Model's influence on human spoken communication](https://gemini.google.com/share/fa763d406046)
 - 20 Jan 2026. [Portkey Models](https://github.com/portkey-ai/models) is a repo of model related data (e.g. price, max tokens, capabilities, etc.) for a large number of models. Somewhat similar to Simon Willison's [LLM Prices](https://github.com/simonw/llm-prices).
-- 09 Jan 2025. [CLIProxyAPI](https://help.router-for.me/) seems a good way to allow any CLI coding agent (Codex, Claude Code, etc.) to work with any provider (e.g. Gemini, OpenRouter, etc.) The documentation needs a few more examples, but it's usable.
+- 09 Jan 2026. [CLIProxyAPI](https://help.router-for.me/) seems a good way to allow any CLI coding agent (Codex, Claude Code, etc.) to work with any provider (e.g. Gemini, OpenRouter, etc.) The documentation needs a few more examples, but it's usable.
   - `mise x github:router-for-me/CLIProxyAPI -- cli-proxy-api` starts a local server that proxies requests.
   - Create a [`config.yaml`](https://help.router-for.me/configuration/basic.html), update the keys, and configure your coding agent, e.g. [Codex](https://help.router-for.me/agent-client/codex.html) to use it.
   - It's also a good way to see what prompts are being sent by the various harnesses.
@@ -2820,7 +2828,7 @@ Claude Code notes
 - 08 Jan 2025. [smolagents](https://huggingface.co/blog/smolagents) is a new agents library from HuggingFace. It seems simple enough to use.
 - 08 Jan 2025. [whisper-flow](https://github.com/dimastatz/whisper-flow/) does real-time speech transcription!
 - 08 Jan 2025. [Switchboard-1](https://catalog.ldc.upenn.edu/LDC97S62) is a labelled audio corpus with ~260 hours of speech. It has ~2,400 calls among 500+ speakers in the US.
-- 07 Jan 2024. [Voyage AI Embeddings](https://docs.voyageai.com/docs/embeddings) have a [higher quality, similar price](https://blog.voyageai.com/2025/01/07/voyage-3-large/) compared to OpenAI embeddings. There's a clear benefit to replacing `text-embedding-3-large` with `voyage-3-lite`. There's a 200 MTok free tier currently.
+- 07 Jan 2025. [Voyage AI Embeddings](https://docs.voyageai.com/docs/embeddings) have a [higher quality, similar price](https://blog.voyageai.com/2025/01/07/voyage-3-large/) compared to OpenAI embeddings. There's a clear benefit to replacing `text-embedding-3-large` with `voyage-3-lite`. There's a 200 MTok free tier currently.
 - 05 Jan 2025. [TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany) is a benchmark of real-world [tasks](https://github.com/TheAgentCompany/TheAgentCompany/tree/main/workspaces/tasks) like:
   - [Arranging a meeting room](https://github.com/TheAgentCompany/TheAgentCompany/blob/main/workspaces/tasks/admin-arrange-meeting-rooms/task.md)
   - [Analyze a spreadsheet](https://github.com/TheAgentCompany/TheAgentCompany/blob/main/workspaces/tasks/ds-answer-spreadsheet-questions/task.md)
@@ -2915,7 +2923,7 @@ Claude Code notes
     - **Evaluator-optimizer**: One model checks another in a loop. A->B->A->B->...->Z. E.g. Literary translation. Self-healing code. Policy violation checks.
     - **Human-in-the-loop Checkpoints**: The workflow explicitly requests human review at certain stages. A->B->(Human)->C->Z. E.g. Sensitive content review. High-stakes decision making. Ambiguous tasks.
   - **Agents** are LLMs that dynamically direct their own processes and tool usage, consulting tools or the user as needed.
-- 21 Dec 2025. A clever trick to prevent voice models from speaking too quickly. Use a "stay silent" function call. [Ref](https://x.com/ilanbigio/status/1870218818288558396?t=Bo-BdgJ0hFKOJ0urC0HYBQ)
+- 21 Dec 2024. A clever trick to prevent voice models from speaking too quickly. Use a "stay silent" function call. [Ref](https://x.com/ilanbigio/status/1870218818288558396?t=Bo-BdgJ0hFKOJ0urC0HYBQ)
 - 19 Dec 2024. o1-preview diagnoses better than doctors. [Harvard](https://arxiv.org/pdf/2412.10849)
 - 18 Dec 2024. OpenAI's release of ephemeral tokens via sessions (valid for 1 minute) are a useful way of exposing apps for public demos. Currently it works only for the Realtime API, though.
 - 18 Dec 2024. [SpreadsheetLLM](https://arxiv.org/abs/2407.09025) is a way of encoding spreadsheets in an LLM friendly format. It's good for 1K+ rows. For lower, Markdown > XML > HTML. However, [Table Meets LLM](https://arxiv.org/abs/2305.13062v4) suggests that HTML > XML > Markdown, so this is unclear.
