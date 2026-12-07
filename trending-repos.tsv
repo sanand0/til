@@ -1,3 +1,25 @@
+🟣	GO	    1886	   192	2026-12-06	google/agentmesh	Agent Mesh
+🟣	GO	    2593	   209	2026-12-06	datazip-inc/olake-go	OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.
+🟣	JS	    2590	   781	2026-12-06	elviscjn-cjn/antigravity-context-viewer	Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI
+🟣	JS	    6631	   521	2026-12-06	yuaotian/antigravity-proxy	🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。
+🟣	PY	   24848	  4566	2026-12-06	XiaoYouChR/Ghost-Downloader-3	The only downloader you need. 下载器的集大成者。
+🟣	PY	    1278	   318	2026-12-06	henriquesebastiao/downtify	Download and listen to your music, playlists, and podcasts, along with album art and metadata
+🟣	PY	    5098	   294	2026-12-06	google-gemini/gemini-skills	Skills for the Gemini API, SDK and model/agent interactions
+🟣	PY	   15995	   139	2026-12-06	encode/httpx	A next generation HTTP client for Python. 🦋
+🟣	PY	    3437	   259	2026-12-06	majidmanzarpour/threejs-game-skills	Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
+🟣	SH	    6497	    38	2026-12-06	MichaIng/DietPi	Lightweight justice for your single-board computer!
+🟣	SH	    2581	   412	2026-12-06	hotyue/IP-Sentinel	IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位偏移（IP送中）及风控分过高的痛点，并配合 Telegram 实现全球多节点“低功耗、拟真、无人值守”的自动化资产养护。
+🟣	SH	   11255	  3008	2026-12-06	mjmirza/app-store-compliance	Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+🟣	SH	     568	    87	2026-12-06	stew675/llama-cpp-rdna-boosts	A set of performant RDNA/HIP patches against llama.cpp focusing on high speed inferencing with numerics assurance
+🟣	SH	     695	   192	2026-12-06	orwa-mahmoud/nightshift	Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get reviewable results with a receipt for each item showing what changed, which checks ran, and what needs your attention. Available for Claude Code, Codex, and Cursor.
+🟣	SH	   10691	    16	2026-12-06	super-linter/super-linter	Combination of multiple linters to run as a GitHub Action or standalone
+🟣	TS	    6553	   476	2026-12-06	Marker-Inc-Korea/AutoRAG	Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
+🟣	TS	    2768	   638	2026-12-06	alexgreensh/anidoodle	Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.
+🟣	TS	   32017	   738	2026-12-06	Infisical/infisical	Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+🟣	TS	    5506	  1590	2026-12-06	WhiteTowerAI/ohmygame	The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.
+🟣	TS	   47823	   103	2026-12-06	prisma/orm	The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.
+🟣	TS	   16365	   530	2026-12-06	yc-software/qm	Multiplayer agent harness for teams
+🟣	TS	   41039	   176	2026-12-06	trpc/trpc	🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
 🟣	SH	   54628	  1179	2026-11-29	obsidianmd/obsidian-skills	Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 🟣	TS	    3316	   577	2026-11-29	ardia-browser/ardia	A free Chromium browser for the Mac: Arc's sidebar, Dia's polish. Chat on Discord: discord.gg/TdhuXrbcA6
 🟣	TS	    4873	  1695	2026-11-29	n8n-io/nod	Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.

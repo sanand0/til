@@ -1,5 +1,21 @@
 # Things I learned
 
+## Dec 2026
+
+- 05 Dec 2026. What's hard is valuable. But that keeps changing over time. <!-- https://claude.ai/chat/d92a390a-af9b-41e5-9470-d0070e8978c8 -->
+  - Food: Finding it -> growing it -> distributing it -> refusing it. My advice: don't waste food -> don't waste appetite.
+  - Code: Writing it -> running it -> deploying it -> knowing what to code. My advice: plan carefully -> prototype rapidly.
+  - Books: Copying it -> publishing it -> selling it -> reading a whole book. My advice: read widely -> read deeply.
+  - Maps: Surveying -> charting -> navigating -> deciding where to go. My advice: hire a guide -> carry a map -> wander on purpose.
+  - Music: Playing -> recording music -> shipping at scale -> a song someone plays twice. My advice: practice well -> prepare well -> pick well.
+  - Pictures: Painting a face -> sitting still for a camera -> capturing the moment -> believing the photo. My advice: smile -> enjoy -> verify!
+
+  _Spend_ what's easy. Protect what's hard.
+- 05 Dec 2026. Like over-eating, over-wealth can be unhealthy - [Study 1](https://doi.org/10.1002/mar.21387), [Study 2](https://pubmed.ncbi.nlm.nih.gov/25347131/). Or at least, [benefits plateau](https://doi.org/10.1073/pnas.2208661120).
+  But I might be wrong: [millionaries](https://pubmed.ncbi.nlm.nih.gov/29320930/) and [lottery winners](https://www.nber.org/papers/w24667) _do_ get happier. <!-- https://chatgpt.com/c/6b151cde-8924-83ec-8792-546af460fa7e -->
+- 01 Dec 2026. I've a feeling that influiencing the top university entrance exams might have the highest trickle down impact on changing the education system. I mean, change what JEE rewards, and schools, tuition centres, parent incentives, ... a fair number of things could change. And the effort might be less
+- 01 Dec 2026. I stood at a [Yo-Chi](https://yochi.com.sg/) queue behind ~100 people. There was 1 male teen 9 people ahead, a 50-year-old man 22 people behind me, and a few pre-teen boys scattered. The rest were female, mostly teens, with a few under 30. I haven't felt this out-of-place in a while. But the toppings did taste good!
+
 ## Nov 2026
 
 - 29 Nov 2026. [Interview with a Productivity Freak in 2026](https://www.youtube.com/watch?v=guvFKt_Zjqw). Funny, and feels like me. Time to [sharpen the saw](https://www.franklincovey.com/courses/the-7-habits/habit-7/) less and actually DO something. Like actually watching that full 6m video than feel happy about journaling it.
@@ -202,7 +218,7 @@
 - 22 Jul 2026. `Alt+Shift+Right Arrow` expands selection in VS Code, and `Alt+Shift+Left Arrow` shrinks selection. That's useful in Markdown, HTML, etc. to select sections. Since [Jun 2026](https://code.visualstudio.com/updates/v1_120#_smart-select-for-markdown-tables), this also lets you select a specific Markdown table cell, row, or entire table. Also, since [Jan 2026](https://code.visualstudio.com/updates/v1_109#_select-bracket-and-string-content-with-double-click), double-clicking _just inside_ quotes or brackets selects the entire contents inside.
 - 17 Jul 2026. Both `nl FILE` and `cat -n FILE` add line numbers to files, but `nl` skips blank lines by default, `cat` doesn't.
 - 16 Jul 2026. I find 🔴🟡🟢 convenient status indicators in my notes. Similar ones are: 🟥🟨🟩, ❤️💛💚, 📕📙📗. I'm not fully convinced by: 😄😐😞, █ ▒ ░, ↑ → ↓, ▁▂▃▄▅▆▇, ■ ⬔ □, ● ◐ ○, ⚫ ⚪ 🔘, 🌕 🌗 🌑, etc. though they might have their uses. <!-- https://claude.ai/chat/dc7d6d66-7d68-4c15-99be-09c841dfbb6e + https://gemini.google.com/app/0c8b3d0659763fc7 -->
-- 13 Jul 2026. Python 3.3 introduced `str.casefold()`.  It performs more comprehensive Unicode caseless matching than `lower()`; `'Straẞe'.casefold()` becomes `'strasse'`. `contextlib.closing(x)` calls `x.close()` when its context exits. In a dataclass, use `x: list = dataclasses.field(default_factory=list)`, not a mutable literal default.
+- 13 Jul 2026. Python 3.3 introduced `str.casefold()`. It performs more comprehensive Unicode caseless matching than `lower()`; `'Straẞe'.casefold()` becomes `'strasse'`. `contextlib.closing(x)` calls `x.close()` when its context exits. In a dataclass, use `x: list = dataclasses.field(default_factory=list)`, not a mutable literal default.
   I learnt these while reviewing Codex-generated Python—illustrating, rather than proving, that reviewing AI-generated code can teach and catch errors #ForNow. Do not discriminate against intelligence - artificial or otherwise.
 - 13 Jul 2026. Here's a nice idea from ChatGPT. "When itching to correct or clarify, FIRST restate their position to their satisfaction. 'Did I get you right, fully?'" <!-- https://chatgpt.com/c/6a35f0c1-ff74-83e8-a8c7-78ec10e8e450 Aarushi -->
   This emerged from the prompt suffix: Based on your research, and my past conversations, what are the top areas where and how (specifically) I can apply this principle on myself and others to maximize impact?
@@ -242,7 +258,7 @@
 - 27 Jun 2026. Cloudflare let's agents create [temporary accounts](https://blog.cloudflare.com/temporary-accounts/) so that they can deploy and test. Enables trial and error - a powerful capability. Just use `npx wrangler deploy --temporary`.
 - 26 Jun 2026. [`kage`](https://github.com/tamnd/kage) is an easy CLI to clone websites and read offline. For example, `kage clone https://simonwillison.net/2026/Jun/ -o ~/tmp/site --scope-prefix /2026/Jun/ --max-depth 1` clones all Jun 2026 articles from Simon Willison's blog. Then `kage serve ~/tmp/site` serves it locally. While it's easy, the only time I need this is on a flight, and in that case, a local RSS feed app works better. I'm using [`newsboat`](https://newsboat.org/) for that.
 - 25 Jun 2026. DuckDB 2.0 has a [VARIANT](https://duckdb.org/docs/current/sql/data_types/variant) type that's basically fast + compact JSON, [`CREATE TRIGGER``](https://youtu.be/7XkzSu-ozy4?t=1128) and other interesting improvements. [DuckCon #7](https://duckdb.org/events/2026/06/24/duckcon7/)
-- 24 Jun 2026. The files `.git/info/exclude` and `~/.config/git/ignore` are also ignored by git, like `.gitignore`, but useful if you don't want to commit them into the `.gitignore` file. For example, `.DS_Store` makes sense only for Mac machines, not each repo. `.vscode/` makes sense only for VS Code users.  [Nelson Figueroa](https://nelson.cloud/.gitignore-isnt-the-only-way-to-ignore-files-in-git/)
+- 24 Jun 2026. The files `.git/info/exclude` and `~/.config/git/ignore` are also ignored by git, like `.gitignore`, but useful if you don't want to commit them into the `.gitignore` file. For example, `.DS_Store` makes sense only for Mac machines, not each repo. `.vscode/` makes sense only for VS Code users. [Nelson Figueroa](https://nelson.cloud/.gitignore-isnt-the-only-way-to-ignore-files-in-git/)
 - 24 Jun 2026. [Justin Poehnelt](https://github.com/jpoehnelt), author of the brilliant [Google Workspace CLI `gws`](https://github.com/googleworkspace/cli/), was fired for it. There have been no updates for 3 months, but none may be required - it feels perfect. [X](https://x.com/JPoehnelt/status/2069482265953087602)
 - 24 Jun 2026. [Lore](https://github.com/EpicGames/lore) is a centralized version control system for large binaries. If you have large binaries (e.g. images, videos, ...) that multiple people edit, it's better than Git LFS or Perforce. [ChatGPT](https://chatgpt.com/share/6a3bd941-7458-83ee-a61c-b145913b8cf3)
 - 24 Jun 2026. [Deno Desktop](https://docs.deno.com/runtime/desktop/) lets you use JS to build desktop apps. I tried it. It's easy to install, compact to code, leverages familar web technology, and compiles to multi-platform binary. The binaries are a bit larger than I'd like, though - 80MB for a Hello World on Linux/Windows and ~70MB on Mac.
@@ -364,7 +380,7 @@
 - 07 Apr 2026. I enabled CloudFlare's new dynamic [Client-Side Security](https://blog.cloudflare.com/client-side-security-open-to-everyone/) monitor. If someone hacks my [website](https://www.s-anand.net/) or the libraries I use, it does a quick filter with a fast neural network, then falls back to an LLM to check if it's safe, _then_ serves the content.
 - 07 Apr 2026. CloudFlare practically rewrote WordPress into a new Astro-based CMS: [EmDash](https://blog.cloudflare.com/emdash-wordpress/)! It runs natively on CloudFlare (and elsewhere), is agent-friendly, quite secure, can export/import from WordPress.
 - 07 Apr 2026. Linux optimization settings I noted from a [deleted post](https://blog.fsck.com/2026/03/30/linux-power-tuning-meteor-lake/)
-  ```bash
+  ````bash
   gsettings set org.gnome.desktop.interface enable-animations false
   gsettings set org.gnome.desktop.interface cursor-blink false
   gsettings set org.gnome.settings-daemon.plugins.power idle-dim true
@@ -373,6 +389,7 @@
   gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-battery-timeout 900
   # gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-timeout 1200
   ```cd ~
+  ````
 - 07 Apr 2026. [git-restore-mtime](https://github.com/MestreLion/git-tools) is part of the git-tools package and sets the modified time of files to their last committed time. Useful when cloning repos.
 - 06 Apr 2026. UNIX has a `script` command that runs a shell and logs it. For example:
   - `script -c fish session.log` starts a new `fish` shell and logs it to `session.log`.
@@ -401,7 +418,7 @@
 - 23 Mar 2026. [OpenAI acquired Astral!](https://simonwillison.net/2026/Mar/19/openai-acquiring-astral/). This will likely slow down the new wonderful tools accelerating the Python ecosystem. Like with [PromptFoo](https://openai.com/index/openai-to-acquire-promptfoo/) and [OpenClaw](https://steipete.me/posts/2026/openclaw), this seems to be about talent. The "acqui-hire" mode seems a _clear_ niche career path now, and an alternative to getting hired (you get a much higher salary) or getting acquired (you take on much higher risk).
 - 23 Mar 2026. [quickjs-emscripten](https://www.npmjs.com/package/quickjs-emscripten) lets you run isolated JS code securely in the browser, CloudFlare workers, NodeJS, and Deno. It compiles to WASM. @sebastianwessel/quickjs is a higher-level TS wrapper. [Simon Willison](https://github.com/simonw/research/tree/main/javascript-sandboxing-research)
 - 23 Mar 2026. [Manyana](https://bramcohen.com/p/manyana) is a CRDT based version control system. It sounds like a good idea but I'm sceptical because merge conflicts are a "what should I do" problem more than "how". With [agents doing more merge conflict management](https://simonwillison.net/guides/agentic-engineering-patterns/using-git-with-coding-agents/), I am not sure this will offer a concrete benefit - but probably no harm either.
-- 22 Mar 2026. [EARS (Easy Approach to Requirements Syntax)](<https://www.google.com/search?q=EARS+(Easy+Approach+to+Requirements+Syntax)&oq=EARS+(Easy+Approach+to+Requirements+Syntax)>) is a simple structure for requirements. For [example](https://github.com/github/spec-kit/issues/1356), "Users should be able to drag tasks between columns. The app needs to work offline too. Handle errors gracefully." becomes the following - which AI can convert to and is easier to spot errors in. State machines and decision tables are useful alternatives, too.
+- 22 Mar 2026. [EARS (Easy Approach to Requirements Syntax)](https://www.google.com/search?q=EARS+(Easy+Approach+to+Requirements+Syntax)&oq=EARS+(Easy+Approach+to+Requirements+Syntax)) is a simple structure for requirements. For [example](https://github.com/github/spec-kit/issues/1356), "Users should be able to drag tasks between columns. The app needs to work offline too. Handle errors gracefully." becomes the following - which AI can convert to and is easier to spot errors in. State machines and decision tables are useful alternatives, too.
   - **REQ-001** (Event): When the user drags a task card to a different column, the system shall update the task status to match the destination column.
   - **REQ-002** (State): While the application is offline, the system shall store task updates in local storage.
   - **REQ-003** (Event): When the application reconnects, the system shall synchronize locally stored updates with the server.
@@ -1523,7 +1540,7 @@
 - 10 Sep 2025. The [npm phishing email was a great one](https://xeiaso.net/notes/2025/we-dodged-a-bullet/). It [compromised chalk](https://www.aikido.dev/blog/npm-debug-and-chalk-packages-compromised) which is used in most npm packages. This may be one of the best supply chain attacks in recent times and makes me want to pin versions instead of using `npx -y`. Also makes me glad that I'm sponsoring [@isaacs](https://github.com/isaacs) and [@sindresorhus](https://github.com/sindresorhus) - two _critical_ open source maintainers.
 - 10 Sep 2025. "I pay for YouTube Premium. For my money, it’s the best bang-for-the-buck subscription service on the market". - [Gavin Andregg](https://anderegg.ca/2025/09/08/youtube-is-a-mysterious-monopoly)
 - 09 Sep 2025. You can create an [infinite leaflet map with nano banana](https://github.com/seezatnap/nano-banana-infinimap).
-- 08 Sep 2025. The [Reod](https://coppermind.net/wiki/Reod) on [Elantris](<https://coppermind.net/wiki/Elantris_(city)>) might have been triggered by [Jaddeth](https://coppermind.net/wiki/Jaddeth) who might be an [Autonomy](https://coppermind.net/wiki/Autonomy) avatar. [ChatGPT](https://chatgpt.com/share/68be4c74-afa8-800c-b004-7a1565cb2487)
+- 08 Sep 2025. The [Reod](https://coppermind.net/wiki/Reod) on [Elantris](https://coppermind.net/wiki/Elantris_(city)) might have been triggered by [Jaddeth](https://coppermind.net/wiki/Jaddeth) who might be an [Autonomy](https://coppermind.net/wiki/Autonomy) avatar. [ChatGPT](https://chatgpt.com/share/68be4c74-afa8-800c-b004-7a1565cb2487)
 - 06 Sep 2025. A quick way to get the docs for an npm package is `npm view package-name readme`. For PyPi, it's `curl -s https://pypi.org/pypi/package-name/json | jq -r .info.description`
 - 04 Sep 2025. [gitingest](http://gitingest.com/) has a [CLI](https://github.com/coderamp-labs/gitingest). `uvx gitingest https://github.com/owner/repo` fetches the code in the Git repo suitable for passing to an LLM.
 - 03 Sep 2025. You can use the `<script>` tag in XML to render RSS, as an alternative to XSLT. [Jake Archibald](https://jakearchibald.com/2025/making-xml-human-readable-without-xslt/)
@@ -1952,12 +1969,15 @@
     $$('table[aria-labelledby="version-history"] tbody tr')
       .map((tr) => {
         const a = tr.querySelector("a");
-        const date = new Date(tr.querySelector("time").getAttribute("datetime")).toLocaleDateString("en-GB", {
-          day: "numeric",
-          month: "short",
-          year: "numeric",
-        });
-        return `- [${a.textContent.trim()}](https://npmjs.com${a.getAttribute("href")}): ${date}.`;
+        const date = new Date(tr.querySelector("time").getAttribute("datetime"))
+          .toLocaleDateString("en-GB", {
+            day: "numeric",
+            month: "short",
+            year: "numeric",
+          });
+        return `- [${a.textContent.trim()}](https://npmjs.com${
+          a.getAttribute("href")
+        }): ${date}.`;
       })
       .join("\n"),
   );

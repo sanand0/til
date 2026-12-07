@@ -1,5 +1,20 @@
 # LLM learnings
 
+## Dec 2026
+
+- 05 Dec 2026. AI Shopping recommendations are less robust than I thought, #ForNow. [Ethan Mollick](https://x.com/emollick/status/2124970360445796544)
+- 05 Dec 2026. How well someone knows what they want when prompting an agent seems a pretty important skill. It's the difference between a novice versus a software architect prompting. It's the difference between the end user versus a contractor prompting. Do you know what you want? Can you smell the bugs? Can you feel the outcome?
+- 03 Dec 2026. "Start with the hardest version you can check." High-leverage advice from [Addy Osmani](https://x.com/addyosmani/status/2128026328871952420) on how to be ambitious with agents.
+- 02 Dec 2026. My learnings on how to run an innovation team from [How to run your product team like a research lab | Dan Shipper (Every)](https://www.youtube.com/watch?v=DqF08Dz3nok)
+  - Keep teams VERY small. One, maybe 2 people. Coordination is hard.
+  - Pick one pirate who ventures out wildly. And an architect who shapes what they find.
+  - Dog-food the output. Tighten feedback loop by BEING the users.
+  - Run multiple parallel experiments. Overlap is OK, even good.
+  - Communicate yours results AND plans.
+  - Ensure value: publish blogs, run training / workshops, client programs, ...
+- 02 Dec 2026. [Realtime video generation](https://hjrphoebus.github.io/Semantic-Forcing/) seems close to reality. [Hybrid Attention](https://arxiv.org/abs/2604.10103) manages almost 30fps.
+- 01 Dec 2026. I was keen on testing [Codex composer predictions](https://help.openai.com/en/articles/20001601-composer-predictions-in-codex) after [Charlie Marsh's glowing praise](https://x.com/charliermarsh/status/2127455845617414256) - but it's not yet available for Plus users #ForNow.
+
 ## Nov 2026
 
 - 26 Nov 2026. Astra made a discovery in _history_, of all subjects. [It found who authored a sketchbook from 1808](https://x.com/HistoryGPT/status/2125213218045858149).
