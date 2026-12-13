@@ -2,6 +2,30 @@
 
 ## Dec 2026
 
+- 12 Dec 2026. Notes from Sam Altman at [Stanford CS153 Frontier Systems - Scale, AGI, and the Future of Everything](https://www.youtube.com/watch?v=F_7M4Hc-usM):
+  - Don't assign problems. If it's obvious to you, it's obvious to many others. Have people ideate themselves. Engineer an environment that bubbles up good ideas. I try this in my innovation team and [TDS](https://tds.s-anand.net/) needs that environment too.
+  - Factor in the emergent properties at scale into the possibility scan skill. Scaling invariably leads to new emergent properties.
+  - Factor in what depreciates. For example, there may be no point In building something that works when there is no Wi-Fi, when Wi-Fi is becoming more and more ubiquitous.
+  - Energy utilities find it difficult to sell electricity as a concept - and instead, sold "lights at night". Instead of selling intelligence, what should we sell? Junior employees?
+- 12 Dec 2026. [Cohere Transcribe 2](https://cohere.com/blog/transcribe-2) seems promising. But [Hex](https://anoma.ly/hex/), which I use for local transcription, reports #ForNow:
+
+  | Model                                                                                 | Lag  |   Error |
+  | :------------------------------------------------------------------------------------ | :--- | ------: |
+  | [Parakeet Unified English](https://huggingface.co/nvidia/parakeet-unified-en-0.6b)    | None | 1 in 63 |
+  | [Cohere Transcribe 2](https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0) | < 1s | 1 in 73 |
+
+  ... and I don't see strong enough a reason to switch, yet. The new diarization feature in [Hex 3.8](https://github.com/anomalyco/hex/releases/tag/v3.8.0) is _quite_ bad compared with my current [Gemini transcription prompt](https://github.com/sanand0/blog/blob/730097f82f5a23917e4a28d57bf8116646fd3e34/pages/prompts/transcribe-call-recording.md).
+
+- 11 Dec 2026. I tried Codex's [Fast mode](https://developers.openai.com/api/docs/guides/fast-mode) via `/fast`. No, not worth it. Maybe it's faster, but it costs twice as much, you can't turn it off mid-way with `/fast off` (needs a `config.toml` change and a restart), and I'd rather have parallel sub-agents for speed than faster sessions #ForNow.
+- 11 Dec 2026. Satya Nadella [articulates](https://x.com/satyanadella/status/2129601701812592963) a sensible approach to using AI in a workflow.
+  - Have a smart model observe it and write real-life evals.
+  - Have it benchmark and optimize the cost-quality tradeoff. A smarter intelligence trains a cheaper one.
+  - Repeat with more data.
+- 09 Dec 2026. I tested whether [Code Mode in Claude](https://code.claude.com/docs/en/code-mode) is worth it, e.g. for researching in parallel. A few learnings from just one data point: <!-- https://chatgpt.com/c/6b18f86d-b07c-83ec-b221-6f8d76d9c9e2 -->
+  - 30% faster on research, slightly lower tokens, similar quality.
+  - Code mode works like a REPL and retains outputs as variables - like Jupyter notebooks - and re-uses them #ForNow. That's interesting and powerful.
+  - Non-code mode uses `bash` anyway, so it may not be a huge advantage. Since most APIs are available directly, not just via MCPs, this is a diminishing advantage.
+- 08 Dec 2026. Deploying cyber-security fixes might be as large scale (and boring) a problem as Y2K. [Simon Willison - Coding is Solved](https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do)
 - 05 Dec 2026. AI Shopping recommendations are less robust than I thought, #ForNow. [Ethan Mollick](https://x.com/emollick/status/2124970360445796544)
 - 05 Dec 2026. How well someone knows what they want when prompting an agent seems a pretty important skill. It's the difference between a novice versus a software architect prompting. It's the difference between the end user versus a contractor prompting. Do you know what you want? Can you smell the bugs? Can you feel the outcome?
 - 03 Dec 2026. "Start with the hardest version you can check." High-leverage advice from [Addy Osmani](https://x.com/addyosmani/status/2128026328871952420) on how to be ambitious with agents.
@@ -34,7 +58,7 @@
 - 13 Nov 2026. [Claude's interactive connectors](https://claude.com/resources/articles/interactive-connectors-full-tool) and [OpenAI plugin extensions](https://developers.openai.com/plugins/build/extensions) operate on the same [MCP Apps protocol](https://modelcontextprotocol.io/extensions/apps/overview). Good to see there's a common standard, but I've yet to build an extension to see how similar they really are. [ChatGPT](https://chatgpt.com/share/6af6569f-b1b4-83ec-8263-fe74305e3aa6) <!-- https://chatgpt.com/c/6af3bbd8-6290-83ee-82ad-1812a8d2dcd7 -->
 - 10 Nov 2026. ... "talk through it with an LLM" is going to make complex software more accessible in the same way that GUIs did. [LLM as Interface](https://third-bit.com/2026/11/09/llm-as-interface/). Very true - I feel this myself. I prefer telling ChatGPT to operate my software and I believe more people will do this.
 - 10 Nov 2026. "Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed. Fix what you’re sure about and list the rest for me to review." - A useful prompt via [Alex Albert](https://x.com/alexalbert__/status/2119884951550386671). It's worked well on a couple of uses so far (on Codex GPT 6.1 Sol High).
-- 09 Nov 2026. Software installation instructions are increasingly being written for agents than for humans. [Siddhartha]( 27   https://www.linkedin.com/feed/update/urn:li:activity:7520673274054348800/)
+- 09 Nov 2026. Software installation instructions are increasingly being written for agents than for humans. [Siddhartha]( 27 https://www.linkedin.com/feed/update/urn:li:activity:7520673274054348800/)
 - 06 Nov 2026. Looks like you can use Codex via an API, since the [OpenAI Agents 0.22.0-alpha.1](https://github.com/openai/openai-agents-js/releases/tag/v0.22.0-alpha.1) release is available. "This alpha introduces the embedded Codex harness in the OpenAI Agents SDK for JavaScript and TypeScript." Via [Daniel](https://x.com/dani_avila7/status/2118029110282698803)
 - 06 Nov 2026. The amount I'm delegating to agents is small but growing. In Aug-Sep, a median session took Codex 3.3 minutes and only 4% of my prompts took 20+ minutes. In October, the median session took 7.5 minutes and 13% of my prompts ran 20+ minutes. <!-- https://chatgpt.com/c/6aed535a-42dc-83e8-be4d-41b16fad0a90 -->
 - 06 Nov 2026. ChatGPT image generation will be a [separate quota from Codex](https://x.com/TokenGremlin/status/2117974085313401330) #ForNow.
@@ -77,7 +101,7 @@
 - 14 Oct 2026. [My colleague built his own mobile music player](https://www.mynkpdr.in/posts/my-own-music-player-no-ads/) yesterday using Claude Code and [rea](https://github.com/morluto/rea/) to reverse engineer the YMusic APK. Another example of technically capable users building their own (disposable) software.
 - 13 Oct 2026. [Thinking will become a hobby](https://www.spinellis.gr/blog/20261008/). Interesting point. After all, with the mechanical revolution, exercise became a hobby. (Interestingly, schools teach very little exercise - or most other hobbies.)
 - 13 Oct 2026. Claude Code just told me that "Version 1.0.10 was published only 2 days ago, so to be supply-chain cautious I'll pick a release that's at least 2 weeks old." That's pretty circumspect of it - and I learnt a new term: "supply-chain caution".
-- 12 Oct 2026. Paraphrasing [Andrej Karpathy](https://x.com/karpathy/status/2109361546505966046): LLM capability is *widening* - something I'm seeing in my interactions, too #ForNow.
+- 12 Oct 2026. Paraphrasing [Andrej Karpathy](https://x.com/karpathy/status/2109361546505966046): LLM capability is _widening_ - something I'm seeing in my interactions, too #ForNow.
   - 75% of the population has barely seen LLMs.
   - 20% are free-tier users (searching, writing, maybe booking a flight) who see occasional use.
   - 0.2% see large, complex projects one-shotted: apps, math proofs, ...
@@ -1861,9 +1885,7 @@ Claude Code notes
       while True:
           output, tool_calls = llm(msg, too)
           print("Agent: ", output)  # Always print output if any
-          if (
-              tool_calls
-          ):  # Continue executing tool calls until LLM decides it needs no more
+          if tool_calls:  # Continue executing tool calls until LLM decides it needs no more
               msg += [
                   handle_tool_call(tc) for tc in tool_calls
               ]  # Allow multiple tool calls (may be parallel)
@@ -3689,7 +3711,7 @@ Claude Code notes
 - 25 Jun 2024. [LLM Patterns](https://eugeneyan.com/writing/llm-patterns/) include Evals, RAG, Fine-tuning, Caching, Guardrails, Defensive UX, Collect feedback. Notably:
   - Defensive UX: Microsoft, Google, and Apple have guidelines for Human-AI interactions
   - Collect feedback: Explicit and implicit
-- 25 Jun 2024. [Rouge](<https://en.wikipedia.org/wiki/ROUGE_(metric)>) and [Context Precision](https://docs.ragas.io/en/latest/concepts/metrics/context_precision.html) are [metrics](https://docs.ragas.io/en/latest/concepts/metrics/index.html) to evaluate LLM responses that serve as a starting point -- but not sufficient, usually
+- 25 Jun 2024. [Rouge](https://en.wikipedia.org/wiki/ROUGE_(metric)) and [Context Precision](https://docs.ragas.io/en/latest/concepts/metrics/context_precision.html) are [metrics](https://docs.ragas.io/en/latest/concepts/metrics/index.html) to evaluate LLM responses that serve as a starting point -- but not sufficient, usually
 - 22 Jun 2024. [Luma Labs Dream Machine](https://lumalabs.ai/dream-machine/) generated videos. It's free and is of reasonable quality. Update: 6 Jun 2025. Costs $10/month
 - 22 Jun 2024. [LLM DataHub](https://github.com/Zjh-819/LLMDataHub) has LLM training datasets, regularly updated
 - 08 Jun 2024. Looks like GPT-4o is using CNNs to create vector embeddings of images, with images gridded into a 1x1, 2x2, etc. PLUS OCR. [Ref](https://www.oranlooney.com/post/gpt-cnn/)

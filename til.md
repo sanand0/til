@@ -2,6 +2,21 @@
 
 ## Dec 2026
 
+- 12 Dec 2026. Comment from a Singapore-Indian ex-consultant banker: "Banks make implementing blockchain hard. Large incumbents have an advantage in international payments and won't cooperate. So, replacing something like SWIFT is much harder than, say, a domestic payments system like UPI or PayNow, which are enforceable." [However, SWIFT blockchain ledger does seem to be moving](https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure)
+- 12 Dec 2026. Comment from a B2B services startup founder: "I just scanned for good matches on LinkedIn and sent cold emails. Over 18 months, we have 4 clients." There seems to be value in setting up a personal agent to scan for CXOs at SMEs and reach out.
+- 12 Dec 2026. [Michael Caine on "Using the Difficulty" (2002)](https://www.youtube.com/watch?v=VXSVqg1KCbw)
+
+  > I got it from when I was rehearsing a play when I was a very young actor and I had to come in this scene.
+  >
+  > It was a stage play, I'm behind the flats waiting to open the door, there was an improvised scene between a husband and wife going on inside, and then my they they got carried away and they started throwing things and he threw a chair and it lodged in in the doorway. And I went to get open the door and I just got my head round and I said "I'm sorry, sir, I can't get in!" He said, "What do you mean?" He sees a chair.
+  >
+  > Then he said to me, "Use the difficulty." "What do you mean?" He said, "Well, if it's a comedy, fall over it. If it's a drama, pick it up and smash it!" He said "use the difficulty".
+  >
+  > Now i took that into my own life. You asked my children, they said directly anything bad happens they go "Gotta use the difficulty". How can we work what can we what can we get out of this, you know, "use the difficulty", and so there's never anything so bad that you cannot use that difficulty in. If you can use it a quarter of one percent to your advantage, you're ahead - you didn't let it get you down. You know that's my philosophy: use the difficulty.
+  >
+  > Also, added philosophy is, avoid them if you can!
+- 09 Dec 2026. [sculta](https://github.com/wrong-nebula/sculta) is a 3D modeling engine for agents. 1.7MB binary #ForNow, Rust-based. Feels like a headless blender.
+- 09 Dec 2026. `spd-say --wait --output-module espeak-ng "Hi, what's 2 plus 2?"`
 - 05 Dec 2026. What's hard is valuable. But that keeps changing over time. <!-- https://claude.ai/chat/d92a390a-af9b-41e5-9470-d0070e8978c8 -->
   - Food: Finding it -> growing it -> distributing it -> refusing it. My advice: don't waste food -> don't waste appetite.
   - Code: Writing it -> running it -> deploying it -> knowing what to code. My advice: plan carefully -> prototype rapidly.
