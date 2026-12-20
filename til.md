@@ -2,6 +2,25 @@
 
 ## Dec 2026
 
+- 17 Dec 2026. My main problem with the [dprint VS Code extension](https://marketplace.visualstudio.com/items?itemName=dprint.dprint) is that I can't pass a config file path. I use it mainly to format Markdown files and keep my [dprint.jsonc](https://github.com/sanand0/scripts/blob/343c8c330c7b05b40f4f9e1cc1956245bd9cf5f3/dprint.jsonc) config independent. My alternative is [Custom Local Formatters](https://marketplace.visualstudio.com/items?itemName=jkillian.custom-local-formatters) that gives me more flexibility and lets me use:
+  ```jsonc
+  {
+    "customLocalFormatters.formatters": [
+      {
+        "command": "dprint fmt --stdin md --config ~/code/scripts/dprint.jsonc",
+        "languages": ["markdown"]
+      }
+    ],
+    "[markdown]": {
+      "editor.defaultFormatter": "jkillian.custom-local-formatters"
+    }
+  }
+  ```
+- 16 Dec 2026. Dropbox has a [Linux CLI](https://help.dropbox.com/installs/linux-commands).
+  - `dropbox stop` is useful to pause sync before a flight.
+  - `dropbox filestatus $FILES` shows the status of specific files. Useful to know if it got sync-ed before a flight.
+  - `dropbox status` shows what it's doing right now.
+- 13 Dec 2026. The [Element Capture API](https://developer.chrome.com/docs/web-platform/element-capture) lets you capture a DOM element or a region of a tab. [screen-portal](https://github.com/conroyp/screen-portal) is a simple tool that applies this idea to capture a region and re-share it as a tab.
 - 12 Dec 2026. Comment from a Singapore-Indian ex-consultant banker: "Banks make implementing blockchain hard. Large incumbents have an advantage in international payments and won't cooperate. So, replacing something like SWIFT is much harder than, say, a domestic payments system like UPI or PayNow, which are enforceable." [However, SWIFT blockchain ledger does seem to be moving](https://www.swift.com/about-us/media-centre/press-releases/swifts-blockchain-ledger-ready-use-17-banks-set-pioneer-tokenised-cross-border-payments-trusted-global-infrastructure)
 - 12 Dec 2026. Comment from a B2B services startup founder: "I just scanned for good matches on LinkedIn and sent cold emails. Over 18 months, we have 4 clients." There seems to be value in setting up a personal agent to scan for CXOs at SMEs and reach out.
 - 12 Dec 2026. [Michael Caine on "Using the Difficulty" (2002)](https://www.youtube.com/watch?v=VXSVqg1KCbw)

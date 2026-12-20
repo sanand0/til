@@ -1,3 +1,27 @@
+🟣	GO	   46898	  7935	2026-12-20	BaaRai/ARTEX	ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+🟣	GO	    3590	   265	2026-12-20	betterleaks/betterleaks	Find leaked secrets everywhere.
+🟣	GO	    1954	   148	2026-12-20	vshulcz/deja-vu	Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
+🟣	GO	    2727	   202	2026-12-20	HelixDB/helix-foundry	Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+🟣	GO	    5481	  1794	2026-12-20	abhinavxd/libredesk	Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+🟣	GO	    2236	    43	2026-12-20	GoogleCloudPlatform/scion	
+🟣	JS	     477	   155	2026-12-20	HiveForensics-AI/knolo-core	The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+🟣	PY	    3403	   777	2026-12-20	future-agi/future-agi	Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+🟣	PY	    6020	   135	2026-12-20	NousResearch/hermes-agent-self-evolution	⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA
+🟣	PY	   15780	  1077	2026-12-20	0x4m4/hexstrike-ai	HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+🟣	PY	   24267	   641	2026-12-20	KKKKhazix/khazix-skills	数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+🟣	RS	    3978	   936	2026-12-20	NORMAL-EX/LetRecovery	一款免费开源的 Windows 系统重装工具
+🟣	RS	   11121	   809	2026-12-20	fastrepl/anarlog	Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+🟣	RS	   15364	  3315	2026-12-20	horizon-rust/horizon	Minecraft 26.3 rewritten in Rust.
+🟣	RS	    5119	  1072	2026-12-20	flectar/mail	Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+🟣	RS	    5213	   752	2026-12-20	longbridge/nsh	Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
+🟣	SH	   12923	  1203	2026-12-20	Ryze-AI-Adgent/open-seo-mcp-claude-skills	Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
+🟣	TS	    6798	   192	2026-12-20	netease-youdao/LobsterAI	Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
+🟣	TS	    8686	  1598	2026-12-20	arjun988/blender-skills	94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+🟣	TS	    5380	  3162	2026-12-20	Leonxlnx/cinetic	Cinematic launch films and motion design from code, directed by your coding agent.
+🟣	TS	    2806	   347	2026-12-20	davidondrej/cloudroom	Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
+🟣	TS	    2187	  1069	2026-12-20	spin311/epic-free-games-claim	Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).
+🟣	TS	    8001	    87	2026-12-20	anomalyco/models.dev	An open-source database of AI models.
+🟣	TS	    6026	   519	2026-12-20	monid-ai/monid	Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8
 🟣	GO	    3811	   536	2026-12-13	RuoJi6/ARTEX	Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
 🟣	GO	   26125	    91	2026-12-13	d2lang/d2	D2 is a modern diagram scripting language that turns text to diagrams.
 🟣	GO	    8793	   242	2026-12-13	fluxcd/flux2	Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.

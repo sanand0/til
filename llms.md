@@ -2,6 +2,19 @@
 
 ## Dec 2026
 
+- 19 Dec 2026. Since my enterprise Gemini blocks the `agy` config for tool permissions to "always-proceed" (denied by admin), my `permissions.allow` list includes `sudo`, `rm`, `npx`, `uv`, `docker`, `curl`, ... You know that nervous laugh that builds up before the roller-coaster is about to turn you upside down? That's building up right now!
+  - A few hours later, I replaced it with `command(regex:(?s).*)` which reliably auto-allows every command. Death to timidity!
+- 19 Dec 2026. Microsoft's [FreeHand](https://github.com/microsoft/FreeHand) is a minimal harness - even more minimal than Pi. It works with your ChatGPT / GitHub Copilot subscription, or API keys. Re-inforces that models continue to internalize harness learnings. Try it with `uvx --from freehand-ai freehand`.
+- 18 Dec 2026. [DolphinGemma](https://deepmind.google/models/gemma/dolphingemma/) is an embedding model for Dolphin communication! It's 20 months old but I heard about it for the first time today. The embedding space is pretty diverse: [Bird songs](https://birdnet.cornell.edu/), [Animal sounds](https://github.com/earthspecies/aves), [Species bioacoustics](https://www.earthspecies.org/), [Smells](https://www.osmo.ai/), [AlphaGenome](https://deepmind.google/science/), [Coughs](https://developers.google.com/health-ai-developer-foundations/hear), [Brainwaves](https://github.com/facebookresearch/universal-brain), [SleepFM](https://github.com/zou-group/sleepfm-clinical), [Microbiomes](https://github.com/LironZa/MBEmbed), [Earthquakes](https://github.com/omarmohamed15/U-Trans), [Cosmic light spectra](https://github.com/PolymathicAI/AstroCLIP), [Radio waves](https://github.com/AI4Wireless/LAM4PHY_6G/), [Human life trajectories](https://life2vec.dk/), [Robotic touch](https://github.com/facebookresearch/sparsh), [Flavors](https://github.com/lamypark/FlavorGraph), [Cells](https://github.com/bowang-lab/scGPT), [Crystals & materials](https://github.com/materialsintelligence/mat2vec), [Particle jets](https://github.com/uhh-pd-ml/omnijet_alpha), [Atmosphere](https://www.microsoft.com/en-us/research/project/aurora/), ... <!-- https://gemini.google.com/u/1/app/0359a6b33294e797 -->
+- 15 Dec 2026. [Skydive](https://x.com/OpenAI/status/2132557293476823050) completely changes how I think of working with computers. This feels like screen-sharing with someone as fast on the keyboard as [Jaidev](https://jaidevd.com/)!
+- 14 Dec 2026. A few tips from [How I’m using AI without losing my mind](https://newsletter.pathlesspath.com/p/how-im-using-ai-without-losing-my):
+  - Try more new things. AI makes that easier.
+  - "Hire" services. An auditor, a lawyer, a sommelier, ...
+  - Have it monitor more things.
+  - Dictate more. Type less.
+  - Change interfaces. Every website / app can now have the interface YOU need.
+  - Give AI feedback. Helps it learn, helps you know yourself.
+  - Have fun, consciously!
 - 12 Dec 2026. Notes from Sam Altman at [Stanford CS153 Frontier Systems - Scale, AGI, and the Future of Everything](https://www.youtube.com/watch?v=F_7M4Hc-usM):
   - Don't assign problems. If it's obvious to you, it's obvious to many others. Have people ideate themselves. Engineer an environment that bubbles up good ideas. I try this in my innovation team and [TDS](https://tds.s-anand.net/) needs that environment too.
   - Factor in the emergent properties at scale into the possibility scan skill. Scaling invariably leads to new emergent properties.
